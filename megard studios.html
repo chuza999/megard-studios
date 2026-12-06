@@ -1,0 +1,366 @@
+<html>
+  <head>
+    <title>Megard Studios</title>
+         <style>
+iframe {
+    border-radius: 15px;
+    box-shadow: 0 0 20px lime;
+    animation: videoReveal 2s ease-out;
+}
+
+@keyframes videoReveal {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) rotate(-5deg);
+        box-shadow: 0 0 0 lime;
+    }
+
+    70% {
+        transform: scale(1.05) rotate(1deg);
+        box-shadow: 0 0 40px lime;
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+        box-shadow: 0 0 20px lime;
+    }
+}
+           body {
+              margin: 0;
+              font-family: calibri,
+         sans-serif;
+          }
+
+          body::before {
+              content: "";
+              position: fixed;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              background-image:
+           url("Megard Studios Recording Logo.png");
+              background-size: cover;
+
+              background-position: center;
+          
+              filter: blur(8px);
+              transform: scale(1.1);
+              
+           /*prevent blurry edges
+           */
+              z-index: -1;
+           }
+                div {text-align:left; 
+                     background: rgba(0, 0, 0, 0.5);
+                     padding: 20px;
+                     border-radius: 15px;
+                     margin: 20px;
+      
+           }
+
+         h1 {font-size: 60px; 
+             color: lime;
+             animation:movetitle 2s 
+             ease-out;
+                       glow 1.5s
+             infinite alternate;
+           }
+
+          /* slide down when page loads */
+          @keyframes movetitle {
+              from {
+                  opacity: 0;
+                  transform: translatey(-50px);
+             }
+
+               to {
+                   opacity: 1;
+                   transform: translatey(0)
+              }
+          }
+
+          /* continuous glow effect */
+          @keyframes glow {
+              from {
+                   text-shadow: 0 0 20px lime,
+                                0 0 30px lime,
+                                0 0 40px lime;
+                }
+           }
+            
+           h1 {
+    font-size: 60px;
+    color: lime;
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+
+    animation: movetitle 2s ease-out,
+               glow 1.5s infinite alternate;
+}
+
+/* Hidden glow behind title */
+h1::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(50,255,50,0.9) 0%,
+        rgba(50,255,50,0.4) 40%,
+        transparent 70%
+    );
+    filter: blur(30px);
+    opacity: 0;
+    z-index: -1;
+    transition: all 0.4s ease;
+}
+
+/* Glow appears when cursor is over title */
+h1:hover::before {
+    width: 400px;
+    height: 250px;
+    opacity: 1;
+}
+
+
+
+/* Stronger text glow on hover */
+h1:hover {
+    text-shadow:
+        0 0 10px #fff,
+        0 0 20px lime,
+        0 0 40px lime,
+        0 0 80px lime,
+        0 0 120px lime;
+}
+
+/* Fireflies */
+h1::after {
+    content: "✦ ✦ ✦ ✦";
+    position: absolute;
+    top: -20px;
+    left: -30px;
+    color: #ccff66;
+    font-size: 20px;
+    text-shadow:
+        0 0 5px #ccff66,
+        0 0 15px #ccff66,
+        0 0 30px lime;
+    opacity: 0;
+    pointer-events: none;
+    animation: floatingFireflies 2s infinite alternate;
+}
+
+h1:hover::after {
+    opacity: 1;
+}
+
+@keyframes floatingFireflies {
+    from {
+        transform: translateY(10px);
+    }
+    to {
+        transform: translateY(-10px);
+    }
+}
+
+             h2 {font-size: 40px; 
+             color: lime;
+             animation:movetitle 2s
+             ease-out;
+                       glow 1.5s
+             infinite alternate;
+           }
+
+          /* slide down when page loads */
+          @keyframes movetitle {
+              from {
+                  opacity: 0;
+                  transform: translatey(-50px);
+             }
+
+               to {
+                   opacity: 1;
+                   transform: translatey(0)
+              }
+          }
+
+          /* continuous glow effect */
+          @keyframes glow {
+              from {
+                   text-shadow: 0 0 20px lime,
+                                0 0 30px lime,
+                                0 0 40px lime;
+                }
+           }
+          
+           H3 {color: lime;
+             animation: movetitle 2s 
+             ease-out;
+                       glow 1.5s
+             infinite alternate;
+           }
+
+          /* slide down when page loads */
+          @keyframes movetitle {
+              from {
+                  opacity: 0;
+                  transform: translatey(-50px);
+             }
+
+               to {
+                   opacity: 1;
+                   transform: translatey(0)
+              }
+          }
+
+          /* continuous glow effect */
+          @keyframes glow {
+              from {
+                   text-shadow: 0 0 20px lime,
+                                0 0 30px lime,
+                                0 0 40px lime;
+                }
+           }
+
+
+            p {font-size: 30px;
+             color: white;
+             animation:
+                       movetitle 2s ease-out;
+                       glow 1.5s infinite alternate;
+           }
+
+          /* slide down when page loads */
+          @keyframes movetitle {
+              from {
+                  opacity: 0;
+                  transform: translatey(-50px);
+             }
+
+               to {
+                   opacity: 1;
+                   transform: translatey(0)
+              }
+          }
+
+          /* continuous glow effect */
+          @keyframes glow {
+              from {
+                   text-shadow: 0 0 20px lime,
+                                0 0 30px lime,
+                                0 0 40px lime;
+                }
+           }
+
+            ul {font-size: 30px;
+             color: white;
+             animation: movetitle 2s
+             ease-out;
+                       glow 1.5s 
+             infinite alternate;
+           }
+
+          /* slide down when page loads */
+          @keyframes movetitle {
+              from {
+                  opacity: 0;
+                  transform: translatey(-50px);
+             }
+
+               to {
+                   opacity: 1;
+                   transform: translatey(0)
+              }
+          }
+
+          /* continuous glow effect */
+          @keyframes glow {
+              from {
+                   text-shadow: 0 0 20px lime,
+                                0 0 30px lime,
+                                0 0 40px lime;
+                }
+           }
+
+
+
+         </style>
+  </head>
+  <body>
+     <font face="calibri" color="lime">
+     <div class="header">
+
+  
+          <img src="megard studios recording logo transparent.png"
+               alt="megard studios logo"
+               class="logo">
+          <div class="title-text">
+     <h1>MEGARD STUDIOS</h1>
+     <h2>By Chuzachris co.</h2>
+     <H3><i>Your music.Your sound.Your platform.</i></H3>
+     </div>
+     <style>
+       
+       
+     </style>
+     <p>
+     <font face="calibri" color="white">
+Megard studios is a dynamic music and entertainment company dedicated to promoting talent, supporting artists and making quality music accesible to every one.<BR>
+
+we provide an online music platform where music lovers can discover, stream and download their favourite songs with ease. Our mission is to give talented artists a platform to showcase their creativity, reachwider audiances and grow their musical careeers.
+
+At <b>megard studios</b> we don't just share music, we create opportunities for artists to shine!
+
+      <h2>PROFESSIONAL RECORDING SESSIONS</h2>
+      <p>We also offer professional recording sessions in our studios, providing artists with a creative environments to bring their musical ideas to life. Whether you're an upcoming artist or an established musician, our studio is ready to help you record, develop and bring your sound to the next level.
+    </p>
+    <p>we believe that every artist has a chance to show out what he or she's got!</p>
+ <h2>Featured video</h2>
+ 
+<iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/IUA0dLOywVo"
+    title="Megard Studios Video"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+    <h2>WHAT WE OFFER</h2>
+    <ul>
+      <li>Music uploads and downloads.</li> 
+      <li>Professional studio recording sessions.</li> 
+      <li>A platform for upcoming and established artists.</li> 
+      <li>Music promotion and artist exposure.</li> 
+      <li>A growing community of music lovers.</li>  
+    </ul>
+
+    <img src="icon.png" >
+    <h2>Links</h2>
+  
+ <a 
+ href="https://www.youtube.com/@MegardStudios"
+   target="_blank">
+   YouTube Channel
+   </a>
+
+    <h2>Email links</h2>
+
+    <a href="mailto:chuzarupia@gmail.com">contact us</a>
+    </p>
+    <h2>OUR MISSION</h2>
+    <p>To discover, promote and support musical talent while connecting artists with fans through quality music and professional recording services.<BR>
+    <H3>MEGARD STUDIOS- <i>where talent meets öpportunity and music comes to life!</i></H3>
+   
+   </body>
+</html>
